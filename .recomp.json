@@ -1,0 +1,17 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Steins;Gate",
+  "wikidata": "Q482494",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "status": "released",
+  "targets": ["Windows"],
+  "toolchain": "Rexglue",
+  "approach": "",
+  "original": {"region":"Japan","revision":"0.0.0.1","serial":"FV200801J0X11","sha1":"bec9ed89dae245721cad409d7b401e83e88a300a"},
+  "launchers": [],
+  "maintainers": [],
+  "help": [],
+  "links": [],
+  "notes": ""
+}
